@@ -40,7 +40,7 @@
 #### 🍸 生活娱乐与小游戏 · Life, Gadgets & Games
 | 项目 | 简介 | 技术与形态 |
 | :--- | :--- | :--- |
-| [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | Claude Code 鸡尾酒技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系 | `Claude Code Skill` |
+| [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | Claude Code 鸡尾酒技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系 | `Skills` |
 | [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景 | `Python` |
 | [**yhsjti**](https://github.com/Azeen999/yhsjti) | 永恒世界版 MBTI 趣味测试网页 | `HTML` |
 
