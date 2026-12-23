@@ -22,31 +22,30 @@
 
 ### 👋 About Me
 
-坐标 **深圳 & 香港**，原 **交通 / 土木工程** 专业，现在以 **Python + AI 协同编程** 把脑海里的想法落地成真实可用的软件：
+坐标 **深圳 & 香港**，以 **AI 协同编程** 把脑海里的想法落地成真实可用的软件：
 
-- 🛣️ **工程背景延伸**：结合交通仿真、CAD 与三维建模经验，探索开发解决行业痛点的**专业效率工具**
 - ⚡ **工作提效工具**：围绕日常工作与内容创作做自动化工具，把重复劳动交给程序
 - 🍸 **生活娱乐实验**：围绕生活和小游戏做轻量应用，增加生活趣味
+- 🛣️ **工程背景延伸**：结合交通仿真、CAD 与三维建模经验，探索开发解决行业痛点的**专业效率工具**
 
 ---
 
 ### 🛠️ Featured Projects
 
 #### ⚡ 工作提效工具 · Work & Efficiency
-| 项目 | 简介 | 方向 |
-| :--- | :--- | :--- |
-| [**xhs-toolbox-2025**](https://github.com/Azeen999/xhs-toolbox-2025) | 小红书生态一站式工具箱：覆盖内容分析、创作辅助与竞品研究 | `内容提效工具` |
-| [**cq-xhstool**](https://github.com/Azeen999/cq-xhstool) | 小红书创作辅助工具：支持博主蒸馏、帖子深挖与文案改写 | `文案与分析` |
+| 项目 | 简介 |
+| :--- | :--- |
+| [**xhs-toolbox-2025**](https://github.com/Azeen999/xhs-toolbox-2025) | 小红书生态一站式工具箱：覆盖内容分析、创作辅助与竞品研究
 
-#### 🍸 生活娱乐与小游戏 · Life, Gadgets & Games
-| 项目 | 简介 | 方向 |
-| :--- | :--- | :--- |
-| [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | 鸡尾酒 AI 技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系 | `AI Skill · 调酒` |
-| [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景 | `Python · 运动工具` |
-| [**yhsjti**](https://github.com/Azeen999/yhsjti) | 永恒世界版 MBTI 趣味测试网页 | `趣味互动` |
+#### 🍸 生活娱乐实验 · Life, Gadgets & Games
+| 项目 | 简介 |
+| :--- | :--- |
+| [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | 鸡尾酒 AI 技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系
+| [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景
+| [**yhsjti**](https://github.com/Azeen999/yhsjti) | 永恒世界版 MBTI 趣味测试网页
 
-#### 🚧 探索中 · 工程与专业软件（Traffic & Civil Tools）
-- 正在筹备将 **Python** 与 **AutoCAD / PTV VISSIM / Blender** 结合，开发面向交通仿真数据处理、图纸自动化或三维可视化展示的轻量专业工具（持续更新中）。
+#### 🚧 工程专业优化 · Traffic & Civil Tools
+- （持续更新中）
 
 ---
 
