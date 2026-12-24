@@ -35,14 +35,15 @@
 #### ⚡ 工作提效工具 · Work & Efficiency
 | 项目 | 简介 |
 | :--- | :--- |
+| [**ReadEcho**](https://github.com/Azeen999/ReadEcho) | 读书虫纯文本阅读记忆 AI 技能包：读中防剧透速记、读完引导复盘与评分、极简分享卡片
 | [**Todo**](https://github.com/Azeen999/Todo) | Windows 桌面悬浮便签与待办工具：贴边胶囊悬停预览、独立柔和配色、自由倒计时提醒
 | [**xhs-toolbox-2025**](https://github.com/Azeen999/xhs-toolbox-2025) | 小红书生态一站式工具箱：覆盖内容分析、创作辅助与竞品研究
+| [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景
 
 #### 🍸 生活娱乐实验 · Life, Gadgets & Games
 | 项目 | 简介 |
 | :--- | :--- |
 | [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | 鸡尾酒 AI 技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系
-| [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景
 | [**yhsjti**](https://github.com/Azeen999/yhsjti) | 永恒世界版 MBTI 趣味测试网页
 
 #### 🚧 工程专业优化 · Traffic & Civil Tools
