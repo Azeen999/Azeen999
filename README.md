@@ -35,6 +35,7 @@
 #### ⚡ 工作提效工具 · Work & Efficiency
 | 项目 | 简介 |
 | :--- | :--- |
+| [**Todo**](https://github.com/Azeen999/Todo) | Windows 桌面悬浮便签与待办工具：贴边胶囊悬停预览、独立柔和配色、自由倒计时提醒
 | [**xhs-toolbox-2025**](https://github.com/Azeen999/xhs-toolbox-2025) | 小红书生态一站式工具箱：覆盖内容分析、创作辅助与竞品研究
 
 #### 🍸 生活娱乐实验 · Life, Gadgets & Games
