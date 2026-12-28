@@ -36,7 +36,7 @@
 | 项目 | 简介 |
 | :--- | :--- |
 | [**ReadEcho**](https://github.com/Azeen999/ReadEcho) | 读书虫纯文本阅读记忆 AI 技能包：读中防剧透速记、读完引导复盘与评分、极简分享卡片
-| [**Todo**](https://github.com/Azeen999/Todo) | Windows 桌面悬浮便签与待办工具：贴边胶囊悬停预览、独立柔和配色、自由倒计时提醒
+| [**DotList**](https://github.com/Azeen999/DotList) | Windows 桌面贴边悬浮待办与便签工具：色点分类胶囊、悬停预览三态交互、自由倒计时提醒
 | [**xhs-toolbox**](https://github.com/Azeen999/xhs-toolbox) | 小红书生态一站式工具箱：覆盖内容分析、创作辅助与竞品研究
 | [**live-scoreboard**](https://github.com/Azeen999/live-scoreboard) | 多运动实时直播计分板：支持飞盘、羽毛球、匹克球等场景
 
