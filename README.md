@@ -81,5 +81,4 @@
 
 如果你也对**交通/土木数字化工具、AI 协同做产品**，或者**生活娱乐游戏**感兴趣，欢迎找我交流：
 
-- 📕 **小红书**：[失业的阿展](https://www.xiaohongshu.com/user/profile/62cc087e0000000002000f34)
 - ✉️ **Email**：[siyuan.wang789@gmail.com](mailto:siyuan.wang789@gmail.com)
