@@ -43,7 +43,7 @@
 #### 🍸 生活娱乐实验 · Life, Gadgets & Games
 | 项目 | 简介 |
 | :--- | :--- |
-| [**Cocktail-puppy**](https://github.com/Azeen999/Cocktail-puppy) | 鸡尾酒 AI 技能包：调酒师推荐 × 结构理论 × 现代技法三层知识体系
+| [**PuppyBar**](https://github.com/Azeen999/PuppyBar) | 调酒小狗像素桌面小酒馆 & 私人调酒师 AI 技能包：Windows 230×230 悬浮吧台、165 款独立酒单库集邮打卡、1,605 款品控分级本地酒库
 | [**yhsjti**](https://github.com/Azeen999/yhsjti) | 永恒世界版 MBTI 趣味测试网页
 
 #### 🚧 工程专业优化 · Traffic & Civil Tools
